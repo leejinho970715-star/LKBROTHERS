@@ -71,3 +71,6 @@ body{overflow-x:clip}
 .solution-slider .swiper-slide>img,.solution-slider img.artwork-crop{position:absolute;z-index:1;top:10px;left:7%;width:86%;height:72%;object-fit:contain;object-position:center;clip-path:none}
 .solution-slider strong{bottom:24px;padding:0 18px;line-height:1.35}
 @media(max-width:640px){.solution-slider .swiper-slide>img,.solution-slider img.artwork-crop{top:8px;height:73%}.solution-slider strong{bottom:20px;font-size:14px}}
+
+.partner-grid span{padding:24px}.partner-grid img{width:100%;height:100%;max-width:220px;max-height:92px;object-fit:contain;object-position:center;filter:grayscale(1);opacity:.78;transition:filter .25s,opacity .25s,transform .25s}.partner-grid span:hover img{filter:grayscale(0);opacity:1;transform:scale(1.04)}
+@media(max-width:640px){.partner-grid span{padding:12px}.partner-grid img{max-width:100%;max-height:62px}}
