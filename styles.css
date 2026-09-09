@@ -63,7 +63,7 @@ body{overflow-x:clip}
   .partner-grid span{height:88px;padding:8px;font-size:11px;overflow-wrap:anywhere}
   footer{padding:54px 0}.footer{width:calc(100% - 32px);gap:32px}.footer-links{gap:14px 22px;font-size:14px}
 }
-@media(max-width:360px){.feature-dock{grid-template-columns:1fr}.feature-dock article{justify-content:flex-start;padding-left:16px}.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.business-grid article{grid-template-columns:88px minmax(0,1fr)}.business-icon{height:88px}.business-icon i{width:58px;height:58px}}
+@media(max-width:360px){.feature-dock{grid-template-columns:1fr 1fr;padding-inline:12px}.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.business-grid article{grid-template-columns:88px minmax(0,1fr)}.business-icon{height:88px}.business-icon i{width:58px;height:58px}}
 
 /* Unified solution artwork and filter */
 .solution-slider .swiper-slide{background:#222 url('assets/solution-filter.png') center/100% 100% no-repeat}
