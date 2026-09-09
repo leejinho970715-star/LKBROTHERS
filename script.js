@@ -38,8 +38,9 @@ if (window.gsap && window.ScrollTrigger) {
     if (cards.length) gsap.from(cards, { scrollTrigger: { trigger: cards[0], start: 'top 86%', once: true }, y: 42, autoAlpha: 0, scale: .97, duration: .7, stagger: .09, ease: 'power2.out' });
   });
 
-  gsap.from('.company-image', { scrollTrigger: { trigger: '#company', start: 'top 75%', once: true }, x: -70, autoAlpha: 0, duration: 1, ease: 'power3.out' });
-  gsap.from('.company-copy', { scrollTrigger: { trigger: '#company', start: 'top 75%', once: true }, x: 70, autoAlpha: 0, duration: 1, ease: 'power3.out' });
+  const desktopMotion = window.matchMedia('(min-width: 769px)').matches;
+  gsap.from('.company-image', { scrollTrigger: { trigger: '#company', start: 'top 75%', once: true }, x: desktopMotion ? -70 : 0, y: desktopMotion ? 0 : 35, autoAlpha: 0, duration: 1, ease: 'power3.out' });
+  gsap.from('.company-copy', { scrollTrigger: { trigger: '#company', start: 'top 75%', once: true }, x: desktopMotion ? 70 : 0, y: desktopMotion ? 0 : 35, autoAlpha: 0, duration: 1, ease: 'power3.out' });
   gsap.from('.values-art img', { scrollTrigger: { trigger: '#values', start: 'top 70%', once: true }, y: 80, rotation: 5, autoAlpha: 0, duration: 1.2, ease: 'back.out(1.4)' });
   gsap.to('.values-art img', { y: -18, duration: 2.8, repeat: -1, yoyo: true, ease: 'sine.inOut' });
 } else {
