@@ -10,7 +10,7 @@ document.querySelectorAll('.nav a').forEach((link) => link.addEventListener('cli
 
 if (window.Swiper) {
   new Swiper('.solution-slider', {
-    loop: true,
+    rewind: true,
     speed: 850,
     spaceBetween: 30,
     grabCursor: true,
